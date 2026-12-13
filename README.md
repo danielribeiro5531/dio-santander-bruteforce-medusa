@@ -6,8 +6,8 @@ Projeto prático desenvolvido para o bootcamp de Cibersegurança (Santander / DI
 
 * **Virtualizador:** Oracle VirtualBox (Windows Host)
 * **Rede:** Host-Only isolada (`192.168.56.0/24`) sem exposição externa
-* **Máquina Atacante:** Kali Linux (`192.168.56.102`)
-* **Máquina Alvo:** Metasploitable 2 (`192.168.56.101`)
+* **Máquina Atacante:** Kali Linux (`192.168.56.101`)
+* **Máquina Alvo:** Metasploitable 2 (`192.168.56.102`)
 * **Ferramentas:** Nmap, Enum4linux, Medusa, FTP Client, Smbclient
 
 ---
